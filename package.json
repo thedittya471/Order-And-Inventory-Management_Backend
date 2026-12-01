@@ -1,0 +1,26 @@
+{
+  "name": "orderandinventorybackend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "start": "node --env-file-if-exists=.env src/index.js",
+  "test": "node --test test/unit/*.test.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thedittya471/Order-And-Inventory-Management_Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/thedittya471/Order-And-Inventory-Management_Backend/issues"
+  },
+  "homepage": "https://github.com/thedittya471/Order-And-Inventory-Management_Backend#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}
