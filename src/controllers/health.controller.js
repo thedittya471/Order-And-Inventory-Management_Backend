@@ -1,3 +1,3 @@
-export function getLiveness(_req, res){
-    res.status(200).json({status: 'ok'})
+export function getLiveness(_req, res) {
+  res.status(200).json({ status: 'ok' })
 }
